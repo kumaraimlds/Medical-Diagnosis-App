@@ -2,7 +2,7 @@
 
 https://pubmed.ncbi.nlm.nih.gov/
 
-
+pip install -r requirements.txt
 
 mcp install mcp_tool.py
 
