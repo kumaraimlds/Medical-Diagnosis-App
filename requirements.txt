@@ -5,3 +5,6 @@ lxml
 requests
 fastapi
 uvicorn
+uv
+mcp
+"mcp[cli]"
